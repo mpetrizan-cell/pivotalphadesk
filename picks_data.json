@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T05:06:49.012063-05:00",
-  "updated_at_display": "01-Dec-2026 05:06 ET",
+  "updated_at": "2026-12-02T11:57:56.083499-05:00",
+  "updated_at_display": "02-Dec-2026 11:57 ET",
   "picks": [
     {
       "week": 12,
@@ -18,13 +18,13 @@
       "rr": "1:2.5",
       "benchmark": "SPY",
       "filename": "pad_pick_semana12_2026.html",
-      "status": "open",
-      "current_price": 62.22,
-      "current_date": "2026-11-30",
-      "current_ret_pct": 7.59,
-      "bench_ret_pct": 10.41,
-      "vs_benchmark_pct": -2.82,
-      "days_active": 180,
+      "status": "closed_target1",
+      "current_price": 63.94,
+      "current_date": "2026-12-02",
+      "current_ret_pct": 10.57,
+      "bench_ret_pct": 11.37,
+      "vs_benchmark_pct": -0.8,
+      "days_active": 182,
       "closed_date": null,
       "closed_price": null,
       "levels": {
@@ -34,18 +34,18 @@
           "label": "$54.0\u2013$56.0"
         },
         "target1": {
-          "hit": false,
-          "pct_away": 1.25,
+          "hit": true,
+          "pct_away": -1.47,
           "label": "$63.0"
         },
         "target2": {
           "hit": false,
-          "pct_away": 12.5,
+          "pct_away": 9.48,
           "label": "$70.0"
         },
         "stop": {
           "hit": false,
-          "margin": 11.22,
+          "margin": 12.94,
           "label": "$51.0"
         },
         "gamma_flip": {
@@ -958,6 +958,16 @@
           "date": "2026-11-30",
           "close": 62.22,
           "ret_pct": 7.59
+        },
+        {
+          "date": "2026-12-01",
+          "close": 63.09,
+          "ret_pct": 9.1
+        },
+        {
+          "date": "2026-12-02",
+          "close": 63.94,
+          "ret_pct": 10.57
         }
       ],
       "chart_benchmark": [
@@ -1860,6 +1870,16 @@
           "date": "2026-11-30",
           "close": 732.92,
           "ret_pct": 10.41
+        },
+        {
+          "date": "2026-12-01",
+          "close": 739.05,
+          "ret_pct": 11.33
+        },
+        {
+          "date": "2026-12-02",
+          "close": 739.31,
+          "ret_pct": 11.37
         }
       ]
     }
