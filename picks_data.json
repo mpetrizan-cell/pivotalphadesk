@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T11:57:56.083499-05:00",
-  "updated_at_display": "02-Dec-2026 11:57 ET",
+  "updated_at": "2026-12-03T16:06:41.960022-05:00",
+  "updated_at_display": "03-Dec-2026 16:06 ET",
   "picks": [
     {
       "week": 12,
@@ -18,13 +18,13 @@
       "rr": "1:2.5",
       "benchmark": "SPY",
       "filename": "pad_pick_semana12_2026.html",
-      "status": "closed_target1",
-      "current_price": 63.94,
-      "current_date": "2026-12-02",
-      "current_ret_pct": 10.57,
-      "bench_ret_pct": 11.37,
-      "vs_benchmark_pct": -0.8,
-      "days_active": 182,
+      "status": "open",
+      "current_price": 62.82,
+      "current_date": "2026-12-03",
+      "current_ret_pct": 8.63,
+      "bench_ret_pct": 11.36,
+      "vs_benchmark_pct": -2.73,
+      "days_active": 183,
       "closed_date": null,
       "closed_price": null,
       "levels": {
@@ -34,18 +34,18 @@
           "label": "$54.0\u2013$56.0"
         },
         "target1": {
-          "hit": true,
-          "pct_away": -1.47,
+          "hit": false,
+          "pct_away": 0.29,
           "label": "$63.0"
         },
         "target2": {
           "hit": false,
-          "pct_away": 9.48,
+          "pct_away": 11.43,
           "label": "$70.0"
         },
         "stop": {
           "hit": false,
-          "margin": 12.94,
+          "margin": 11.82,
           "label": "$51.0"
         },
         "gamma_flip": {
@@ -966,8 +966,13 @@
         },
         {
           "date": "2026-12-02",
-          "close": 63.94,
-          "ret_pct": 10.57
+          "close": 63.64,
+          "ret_pct": 10.05
+        },
+        {
+          "date": "2026-12-03",
+          "close": 62.82,
+          "ret_pct": 8.63
         }
       ],
       "chart_benchmark": [
@@ -1878,8 +1883,13 @@
         },
         {
           "date": "2026-12-02",
-          "close": 739.31,
-          "ret_pct": 11.37
+          "close": 738.86,
+          "ret_pct": 11.3
+        },
+        {
+          "date": "2026-12-03",
+          "close": 739.27,
+          "ret_pct": 11.36
         }
       ]
     }
