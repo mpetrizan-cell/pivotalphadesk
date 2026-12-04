@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T16:06:41.960022-05:00",
-  "updated_at_display": "03-Dec-2026 16:06 ET",
+  "updated_at": "2026-12-04T05:45:55.455533-05:00",
+  "updated_at_display": "04-Dec-2026 05:45 ET",
   "picks": [
     {
       "week": 12,
@@ -19,11 +19,11 @@
       "benchmark": "SPY",
       "filename": "pad_pick_semana12_2026.html",
       "status": "open",
-      "current_price": 62.82,
+      "current_price": 62.83,
       "current_date": "2026-12-03",
-      "current_ret_pct": 8.63,
-      "bench_ret_pct": 11.36,
-      "vs_benchmark_pct": -2.73,
+      "current_ret_pct": 8.65,
+      "bench_ret_pct": 11.35,
+      "vs_benchmark_pct": -2.7,
       "days_active": 183,
       "closed_date": null,
       "closed_price": null,
@@ -35,17 +35,17 @@
         },
         "target1": {
           "hit": false,
-          "pct_away": 0.29,
+          "pct_away": 0.27,
           "label": "$63.0"
         },
         "target2": {
           "hit": false,
-          "pct_away": 11.43,
+          "pct_away": 11.41,
           "label": "$70.0"
         },
         "stop": {
           "hit": false,
-          "margin": 11.82,
+          "margin": 11.83,
           "label": "$51.0"
         },
         "gamma_flip": {
@@ -971,8 +971,8 @@
         },
         {
           "date": "2026-12-03",
-          "close": 62.82,
-          "ret_pct": 8.63
+          "close": 62.83,
+          "ret_pct": 8.65
         }
       ],
       "chart_benchmark": [
@@ -1888,8 +1888,8 @@
         },
         {
           "date": "2026-12-03",
-          "close": 739.27,
-          "ret_pct": 11.36
+          "close": 739.18,
+          "ret_pct": 11.35
         }
       ]
     }
