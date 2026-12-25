@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T20:44:48.070155-05:00",
-  "updated_at_display": "23-Dec-2026 20:44 ET",
+  "updated_at": "2026-12-24T20:37:50.290793-05:00",
+  "updated_at_display": "24-Dec-2026 20:37 ET",
   "picks": [
     {
       "week": 12,
@@ -20,11 +20,11 @@
       "filename": "pad_pick_semana12_2026.html",
       "status": "open",
       "current_price": NaN,
-      "current_date": "2026-12-23",
+      "current_date": "2026-12-24",
       "current_ret_pct": NaN,
       "bench_ret_pct": NaN,
       "vs_benchmark_pct": NaN,
-      "days_active": 197,
+      "days_active": 198,
       "closed_date": null,
       "closed_price": null,
       "levels": {
@@ -1041,6 +1041,11 @@
         },
         {
           "date": "2026-12-23",
+          "close": 61.54,
+          "ret_pct": 6.42
+        },
+        {
+          "date": "2026-12-24",
           "close": NaN,
           "ret_pct": NaN
         }
@@ -2028,6 +2033,11 @@
         },
         {
           "date": "2026-12-23",
+          "close": 734.44,
+          "ret_pct": 10.99
+        },
+        {
+          "date": "2026-12-24",
           "close": NaN,
           "ret_pct": NaN
         }
