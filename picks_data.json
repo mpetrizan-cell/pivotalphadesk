@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T21:00:56.424365-05:00",
-  "updated_at_display": "31-Dec-2026 21:00 ET",
+  "updated_at": "2027-01-01T21:08:43.785862-05:00",
+  "updated_at_display": "01-Jan-2027 21:08 ET",
   "picks": [
     {
       "week": 12,
@@ -19,42 +19,42 @@
       "benchmark": "SPY",
       "filename": "pad_pick_semana12_2026.html",
       "status": "open",
-      "current_price": NaN,
+      "current_price": 62.74,
       "current_date": "2026-12-31",
-      "current_ret_pct": NaN,
-      "bench_ret_pct": NaN,
-      "vs_benchmark_pct": NaN,
+      "current_ret_pct": 8.49,
+      "bench_ret_pct": 9.33,
+      "vs_benchmark_pct": -0.84,
       "days_active": 202,
       "closed_date": null,
       "closed_price": null,
       "levels": {
         "entry": {
           "hit": false,
-          "above": false,
+          "above": true,
           "label": "$54.0\u2013$56.0"
         },
         "target1": {
           "hit": false,
-          "pct_away": NaN,
+          "pct_away": 0.41,
           "label": "$63.0"
         },
         "target2": {
           "hit": false,
-          "pct_away": NaN,
+          "pct_away": 11.57,
           "label": "$70.0"
         },
         "stop": {
           "hit": false,
-          "margin": NaN,
+          "margin": 11.74,
           "label": "$51.0"
         },
         "gamma_flip": {
-          "above": false,
-          "regime": "AMPLIFIED",
+          "above": true,
+          "regime": "DAMPENED",
           "label": "$54.5"
         },
         "put_wall": {
-          "above": false,
+          "above": true,
           "label": "$55.0"
         }
       },
@@ -1066,8 +1066,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": NaN,
-          "ret_pct": NaN
+          "close": 62.74,
+          "ret_pct": 8.49
         }
       ],
       "chart_benchmark": [
@@ -1308,7 +1308,7 @@
         },
         {
           "date": "2026-05-21",
-          "close": 736.57,
+          "close": 736.58,
           "ret_pct": 11.32
         },
         {
@@ -2078,8 +2078,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": NaN,
-          "ret_pct": NaN
+          "close": 723.41,
+          "ret_pct": 9.33
         }
       ]
     }
